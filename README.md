@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 3 problems · 0 labs · 0 math · 0 intuition
+**4** solved · 4 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-12-02 | [solution](problems/1103-filter-rows-with-where) |
+| [Remove duplicates with DISTINCT](https://www.deep-ml.com/problems/1105) | easy | 2026-12-02 | [solution](problems/1105-remove-duplicates-with-distinct) |
 | [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-12-02 | [solution](problems/1102-select-specific-columns) |
 | [Sort results with ORDER BY](https://www.deep-ml.com/problems/1104) | easy | 2026-12-02 | [solution](problems/1104-sort-results-with-order-by) |
 
