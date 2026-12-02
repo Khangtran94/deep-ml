@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:38:29.848Z",
+  "generated_at": "2026-12-02T08:44:54.027Z",
   "items": {
     "problem:1102": {
       "kind": "problem",
@@ -50,6 +50,19 @@
       "path": "problems/1105-remove-duplicates-with-distinct",
       "first_solved_at": "2026-12-02T08:38:28.916Z",
       "last_pushed_at": "2026-12-02T08:38:28.916Z",
+      "language": "sql",
+      "lines": 4
+    },
+    "problem:1106": {
+      "kind": "problem",
+      "id": "1106",
+      "title": "Top N with LIMIT",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1106",
+      "path": "problems/1106-top-n-with-limit",
+      "first_solved_at": "2026-12-02T08:44:53.244Z",
+      "last_pushed_at": "2026-12-02T08:44:53.244Z",
       "language": "sql",
       "lines": 4
     }
